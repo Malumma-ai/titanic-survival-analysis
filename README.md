@@ -17,8 +17,7 @@ classes, and test how model complexity and noisy labels affect overfitting.
 - Overfitting experiment: label flipping
 
 ## Data
-Source: <add link to where you got the Titanic file>
-Downloaded: <date>
+Source: (https://github.com/datasciencedojo/datasets/blob/master/titanic.csv)
 Some parts of the notebook use synthetic passengers (made with Python's
 `random` module) to test the pipeline. These are labelled "synthetic".
 
@@ -28,7 +27,7 @@ Some parts of the notebook use synthetic passengers (made with Python's
 3. Open `notebooks/titanic_survival_analysis.ipynb` and choose Restart & Run All
 
 ## Key findings
-<add 3 to 5 sentences once you have your real results>
+
 
 ## Limitations
 Small sample sizes in the synthetic tests, missing ages imputed with medians,
